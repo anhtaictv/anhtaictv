@@ -19,13 +19,40 @@ Tôi phát triển phần mềm trọn gói cho đơn vị, cửa hàng và cộ
 
 ## Công nghệ
 
-| Lĩnh vực | Công cụ |
-| --- | --- |
-| Ngôn ngữ | JavaScript, TypeScript, Python, C# |
-| Frontend | React, Vite, Leaflet, PWA |
-| Backend & CSDL | Node.js, Express, Prisma, SQLite, SQL Server, .NET / WPF |
-| AI & thị giác máy tính | YOLOv8, Whisper, Ollama, Gemini |
-| Hạ tầng | Linux VPS, GitHub Actions |
+**Ngôn ngữ**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=fff)
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=fff)
+![C#](https://img.shields.io/badge/C%23-512bd4?style=flat-square&logo=dotnet&logoColor=fff)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)
+![Vite](https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=fff)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=fff)
+![PWA](https://img.shields.io/badge/PWA-5a0fc8?style=flat-square&logo=pwa&logoColor=fff)
+
+**Backend & CSDL**
+
+![Node.js](https://img.shields.io/badge/Node.js-5fa04e?style=flat-square&logo=nodedotjs&logoColor=fff)
+![Express](https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=fff)
+![Prisma](https://img.shields.io/badge/Prisma-2d3748?style=flat-square&logo=prisma&logoColor=fff)
+![SQLite](https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=fff)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-cc2927?style=flat-square&logo=microsoftsqlserver&logoColor=fff)
+![.NET / WPF](https://img.shields.io/badge/.NET%20%2F%20WPF-512bd4?style=flat-square&logo=dotnet&logoColor=fff)
+
+**AI & thị giác máy tính**
+
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111f68?style=flat-square&logo=yolo&logoColor=fff)
+![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=fff)
+![Ollama](https://img.shields.io/badge/Ollama-000?style=flat-square&logo=ollama&logoColor=fff)
+![Gemini](https://img.shields.io/badge/Gemini-8e75b2?style=flat-square&logo=googlegemini&logoColor=fff)
+
+**Hạ tầng**
+
+![Linux VPS](https://img.shields.io/badge/Linux%20VPS-fcc624?style=flat-square&logo=linux&logoColor=000)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088ff?style=flat-square&logo=githubactions&logoColor=fff)
 
 ## Dự án tiêu biểu
 
