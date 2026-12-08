@@ -5,6 +5,8 @@
 <a href="https://github.com/anhtaictv?tab=repositories"><img src="https://img.shields.io/badge/GitHub-anhtaictv-181717?style=flat-square&logo=github" alt="GitHub" /></a>
 <img src="https://img.shields.io/badge/S%E1%BA%B5n%20s%C3%A0ng-nh%E1%BA%ADn%20d%E1%BB%B1%20%C3%A1n-2ea44f?style=flat-square" alt="Sẵn sàng nhận dự án" />
 
+**Tiếng Việt** · [English](README.en.md)
+
 </div>
 
 ---
