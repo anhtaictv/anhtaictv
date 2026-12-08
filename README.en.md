@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.svg" width="100%" alt="Tạ Anh Tài — Full-stack Developer · Mèo Software. Building lightweight, easy-to-use software that solves real-world problems." />
+<img src="header.en.svg" width="100%" alt="Tạ Anh Tài — Full-stack Developer · Mèo Software. Building lightweight, easy-to-use software that solves real-world problems." />
 
 <a href="https://github.com/anhtaictv?tab=repositories"><img src="https://img.shields.io/badge/GitHub-anhtaictv-181717?style=flat-square&logo=github" alt="GitHub" /></a>
 <img src="https://img.shields.io/badge/Open%20to-new%20projects-2ea44f?style=flat-square" alt="Open to new projects" />
