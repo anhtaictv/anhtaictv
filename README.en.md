@@ -85,7 +85,7 @@ I build end-to-end software for organizations, shops and local communities — f
 
 <div align="center">
 
-<img src="stats.svg" alt="GitHub contribution statistics" />
+<img src="stats.en.svg" alt="GitHub contribution statistics" />
 
 </div>
 
