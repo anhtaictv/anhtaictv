@@ -10,7 +10,7 @@
 <text class="v" y="62">1,706</text><text class="l" y="92">Contributions in 2026</text><text class="s" y="114">incl. private repos</text></g>
 <g transform="translate(512.5,0)" text-anchor="middle">
 <line x1="-102.5" y1="30" x2="-102.5" y2="120" stroke="#d0d7de"/>
-<text class="v" y="62">12</text><text class="l" y="92">Repositories</text><text class="s" y="114">5 pull requests</text></g>
+<text class="v" y="62">13</text><text class="l" y="92">Repositories</text><text class="s" y="114">5 pull requests</text></g>
 <g transform="translate(717.5,0)" text-anchor="middle">
 <line x1="-102.5" y1="30" x2="-102.5" y2="120" stroke="#d0d7de"/>
 <text class="v" y="62">136</text><text class="l" y="92">Active days</text><text class="s" y="114">with at least 1 contribution</text></g>

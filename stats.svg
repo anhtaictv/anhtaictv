@@ -10,7 +10,7 @@
 <text class="v" y="62">1.706</text><text class="l" y="92">Đóng góp năm 2026</text><text class="s" y="114">gồm cả repo riêng tư</text></g>
 <g transform="translate(512.5,0)" text-anchor="middle">
 <line x1="-102.5" y1="30" x2="-102.5" y2="120" stroke="#d0d7de"/>
-<text class="v" y="62">12</text><text class="l" y="92">Repository</text><text class="s" y="114">5 pull request</text></g>
+<text class="v" y="62">13</text><text class="l" y="92">Repository</text><text class="s" y="114">5 pull request</text></g>
 <g transform="translate(717.5,0)" text-anchor="middle">
 <line x1="-102.5" y1="30" x2="-102.5" y2="120" stroke="#d0d7de"/>
 <text class="v" y="62">136</text><text class="l" y="92">Ngày hoạt động</text><text class="s" y="114">có ít nhất 1 đóng góp</text></g>
